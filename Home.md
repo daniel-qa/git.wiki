@@ -17,7 +17,7 @@ git restore ReadMe.md
 git branch
 ```
 只有一個的話，為 master
-不用特別管理分支的問題
+不用特別管理在哪個分支
 
 ***
 
