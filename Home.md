@@ -1,6 +1,6 @@
 # 常用情景 (已有git clone 版本)
 
-* 查詢
+* 查詢 status
 ```
 git status
 ```
@@ -12,6 +12,12 @@ git restore ReadMe.md
 ```
 為缺少 ReadMe.md 檔案的情況
 
+
+* 查詢哪個分支
+```
+git branch
+```
+只有一個的話，為 master
 
 
 ***
