@@ -1,0 +1,7 @@
+我不想建立任何本地分支。
+當然可以。您只需要一個“本地跟蹤分支”，這是一個跟蹤遠端分支的分支，使您可以輕鬆地瞭解專案的最新情況。
+試試這個：
+```
+git checkout master ;# you should have a 'master' branch by default
+git pull ;# to get the newest changes from the remote repo
+```
