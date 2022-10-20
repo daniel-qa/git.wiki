@@ -11,15 +11,13 @@ git status
 git restore ReadMe.md
 ```
 為缺少 ReadMe.md 檔案的情況
-不用管理分支的問題
-
 
 * 查詢哪個分支
 ```
 git branch
 ```
 只有一個的話，為 master
-
+不用特別管理分支的問題
 
 ***
 
