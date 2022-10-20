@@ -3,5 +3,7 @@
 試試這個：
 ```
 git checkout master ;# you should have a 'master' branch by default
+
 git pull ;# to get the newest changes from the remote repo
+
 ```
