@@ -11,6 +11,7 @@ git status
 git restore ReadMe.md
 ```
 為缺少 ReadMe.md 檔案的情況
+不用管理分支的問題
 
 
 * 查詢哪個分支
