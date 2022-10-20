@@ -7,3 +7,10 @@ git checkout master ;# you should have a 'master' branch by default
 git pull ;# to get the newest changes from the remote repo
 
 ```
+
+* 查詢
+```
+ 查看目前分支
+ git branch 
+ Git checkout   #切換 branch
+```
