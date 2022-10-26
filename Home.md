@@ -1,6 +1,7 @@
 
 # Git 指令
 
+## git restore
 * 把當前目錄全部還原
 ```
 git restore ./   
@@ -9,6 +10,13 @@ git restore ./
 
 如果是在 git 紀錄中的目錄或檔案，則會復原
 
+## git pull
+* 拉取最新版本
+```
+git pull
+```
+如果已經有 Modify 的檔案，則會保留
+(保留本地的修改紀錄)
 
 
 # 常用情景 (已有git clone 版本)
