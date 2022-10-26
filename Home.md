@@ -1,7 +1,7 @@
 
 # Git 指令
 
-## git restore
+## * git restore
 * 把當前目錄全部還原
 ```
 git restore ./   
@@ -10,7 +10,7 @@ git restore ./
 
 如果是在 git 紀錄中的目錄或檔案，則會復原
 
-## git pull
+## * git pull
 * 拉取最新版本
 ```
 git pull
