@@ -2,7 +2,7 @@
 # Git 指令
 
 ## git restore
-* 把當前目錄全部還原
+* 把當前目錄全部還原 (還原至最新 pull 的版本)
 ```
 git restore ./   
 ```
