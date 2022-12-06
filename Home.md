@@ -18,7 +18,11 @@ git pull
 如果已經有 Modify 的檔案，則會保留
 (保留本地的修改紀錄)
 
-
+## git checkout
+* 切換分支
+```
+it checkout master
+```
 # 常用情景 (已有git clone 版本)
 
 * 查詢 status
