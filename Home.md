@@ -21,7 +21,7 @@ git pull
 ## git checkout
 * 切換分支
 ```
-it checkout master
+git checkout master
 ```
 # 常用情景 (已有git clone 版本)
 
