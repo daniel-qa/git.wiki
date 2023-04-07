@@ -1,6 +1,31 @@
 
 # Git 指令
 
+##
+* GIT 新增檔案 
+```
+git add <filename.ext>
+git add a.txt    
+git add .
+小數點 ( . ) 代表目前目錄，會把所有尚未版控的檔案 (Untracked files) 加入到 Git 的追蹤清單中，這些檔案 Git才會 進行版控。
+```
+
+* 提交變更 ( 將 Git 狀態中所有異動的部分送進 Repository )
+```
+git commit
+git commit -m "<要留下的版本紀錄訊息>"
+提交變更一定要填寫紀錄，所以會自動開啟 Notepad ( 或 vim ) 讓你輸入紀錄，輸入完儲存並關閉 Notepad，就會自動提交變更完成。
+```
+* 上傳變更
+```
+git push  
+```
+上傳變更至 remote 的 git hub Repository
+
+
+```
+
+
 ## git restore
 * 把當前目錄全部還原 (還原至最新 pull 的版本)
 ```
