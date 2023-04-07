@@ -1,7 +1,6 @@
 
 # Git 指令
 
-##
 * GIT 新增檔案 
 ```
 git add <filename.ext>
