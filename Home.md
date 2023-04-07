@@ -16,16 +16,15 @@ git commit -m "<要留下的版本紀錄訊息>"
 提交變更一定要填寫紀錄，所以會自動開啟 Notepad ( 或 vim ) 讓你輸入紀錄，輸入完儲存並關閉 Notepad，就會自動提交變更完成。
 ```
 * 上傳變更
+
 ```
 git push  
 ```
 上傳變更至 remote 的 git hub Repository
 
 
-```
-
-
 ## git restore
+
 * 把當前目錄全部還原 (還原至最新 pull 的版本)
 ```
 git restore ./   
