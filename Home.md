@@ -97,9 +97,3 @@ git reset HEAD <file_name>： 丢弃暂存区的修改，重新放回工作区�
 git reset –hard HEAD： 清空暂存区，将已提交的内容的版本恢复到本地，本地的文件也将被恢复的版本替换（恢复到上一次commit后的状态，上一次commit后的修改也丢弃）
 学习并转载于：[blog.csdn.net/Sweet_19BaB…](https://link.juejin.cn/?target=https%3A%2F%2Fblog.csdn.net%2FSweet_19BaBa%2Farticle%2Fdetails%2F111950384)
 ```
-```
-作者：forever_小笨
-链接：https://juejin.cn/post/7072912575192629256
-来源：稀土掘金
-著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
-```
