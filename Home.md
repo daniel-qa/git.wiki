@@ -1,6 +1,13 @@
 
 # Git 指令
 
+## 推送本地倉庫至遠端倉庫
+
+```
+git push -u origin master
+```
+git push -u origin master 是一个常见的 Git 命令，用于将本地的 master 分支推送到远程仓库（通常称为 origin）并建立跟踪关系
+
 * GIT 新增檔案 
 ```
 git add <filename.ext>
