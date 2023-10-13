@@ -1,4 +1,14 @@
 
+## 取得 Git 儲存庫
+
+您通常透過以下兩種方式之一取得 Git 儲存庫：
+
+* 1.您可以取得**目前不受版本控制的本機目錄**，並將其**轉換為 Git 儲存庫**，或者
+
+* 2.您可以**從其他地方複製現有的 Git 儲存庫**。
+
+
+
 # [Git 指令](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) 
 
 ## 推送本地倉庫至遠端倉庫
