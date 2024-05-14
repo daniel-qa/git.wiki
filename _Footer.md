@@ -1,1 +1,1 @@
-[Git Reference Doc](https://git-scm.com/docs)
+* [Git Reference Doc](https://git-scm.com/docs)
