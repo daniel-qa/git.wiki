@@ -1,3 +1,5 @@
+* [觀念](https://github.com/daniel-qa/git/wiki/%E8%A7%80%E5%BF%B5)
+
 * [Git Reference Doc](https://git-scm.com/docs)
 
 * [Git Book](https://git-scm.com/book/en/v2)
