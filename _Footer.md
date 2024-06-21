@@ -1,6 +1,6 @@
 * [觀念](https://github.com/daniel-qa/git/wiki/%E8%A7%80%E5%BF%B5)
 
-* [主題](https://github.com/daniel-qa/git/wiki/%E5%B8%B8%E7%94%A8%E6%83%85%E5%A2%83)
+* [主題](https://github.com/daniel-qa/git/wiki/%E4%B8%BB%E9%A1%8C)
 
 * [Git 格式說明](https://github.com/daniel-qa/git/wiki/Git-%E6%A0%BC%E5%BC%8F%E8%AA%AA%E6%98%8E)
 
