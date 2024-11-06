@@ -27,9 +27,23 @@ git checkout develop
 
 這樣，你就可以將整個資料夾推送到遠端儲存庫，並將其納入版本控制。
 
-```
+* 設置上游分支
+
+使用 **git push --set-upstream 命令來設置遠端分支為 TPE/Daniel 的上游分支**：
 
 ```
+git push --set-upstream origin TPE/Daniel
+```
+這個命令會將本地的 TPE/Daniel 分支推送到遠端 origin，並將該分支與遠端的 TPE/Daniel 分支建立關聯。
+
+**以後可以直接使用 git push 和 git pull，而不需要每次指定遠端分支**。
+
+步驟 2: 推送更改
+設置了上游分支之後，你可以直接使用以下命令來推送更改：
+
+bash
+複製程式碼
+git push
 
 
 * [列出版本差異](https://github.com/daniel-qa/git/wiki/%E5%88%97%E5%87%BA%E7%89%88%E6%9C%AC%E5%B7%AE%E7%95%B0)
