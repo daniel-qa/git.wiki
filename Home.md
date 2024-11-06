@@ -16,16 +16,20 @@ git push -u origin feature-xyz
 * 切換分支
 
 ```
-git checkout develop      # 確保當前在 develop 分支上
-git pull origin develop    # 拉取最新的 develop 更新
-```
-
-* 如果你當前不在 develop 分支上，想要切換過去，可以使用以下命令：
+git checkout develop      
 
 ```
-git checkout develop
+* 推送修改
+
+使用 git add <folder-path> 添加資料夾。
+使用 git commit 提交更改。
+使用 git push 推送到遠端。
+
+這樣，你就可以將整個資料夾推送到遠端儲存庫，並將其納入版本控制。
+
 ```
 
+```
 
 
 * [列出版本差異](https://github.com/daniel-qa/git/wiki/%E5%88%97%E5%87%BA%E7%89%88%E6%9C%AC%E5%B7%AE%E7%95%B0)
