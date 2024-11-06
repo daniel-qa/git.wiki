@@ -16,8 +16,7 @@ git push -u origin feature-xyz
 * 切換分支
 
 ```
-git checkout develop      
-
+git checkout develop
 ```
 * 推送修改
 
