@@ -1,3 +1,19 @@
+* 創建分支
+
+假設你現在在 dev 分支，並想創建一個新的分支 feature-xyz，操作會是：
+
+```
+# 確認當前分支
+git branch
+
+# 創建並切換到新分支
+git checkout -b feature-xyz
+
+# 推送到遠端
+git push -u origin feature-xyz
+```
+
+
 
 * [列出版本差異](https://github.com/daniel-qa/git/wiki/%E5%88%97%E5%87%BA%E7%89%88%E6%9C%AC%E5%B7%AE%E7%95%B0)
 
