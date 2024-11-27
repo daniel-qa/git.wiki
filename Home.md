@@ -15,5 +15,42 @@ npm run build
 
 ```
 
+## 本地備分
+
+### 使用 TortoiseGit 进行本地修改的备份（Stash）
+
+右键点击文件夹：在你项目的文件夹中，右键点击空白区域。
+
+**选择 TortoiseGit > Stash Save：**
+
+在右键菜单中选择 TortoiseGit，然后选择 Stash Save。
+输入备注（可选）：在弹出的对话框中，你可以选择输入一些备注（例如：保存当前修改）。
+
+保存修改：点击 OK 完成操作。
+
+### 恢复本地修改
+
+如果你之后需要恢复本地的修改，可以执行以下操作：
+
+右键点击文件夹：再次右键点击项目文件夹。
+
+**选择 TortoiseGit > Stash List**：在右键菜单中选择 TortoiseGit，然后选择 Stash List，这将显示你保存的所有 Stash 条目。
+
+恢复 Stash：选择你想恢复的 Stash 条目，右键点击它，**选择 Apply Stash 或 Pop Stash 来恢复修改。**
+
+### 总结
+
+**使用 Stash Save 来保存本地修改。**
+
+**使用 Stash List 来查看和恢复这些修改。 这样可以确保你的本地修改不被提交到远程仓库，同时可以在需要时恢复它们。**
+
+
+
+
+
+
+
+
+
 # [知識庫](https://github.com/daniel-qa/git/wiki/%E7%9F%A5%E8%AD%98%E5%BA%AB)
 
