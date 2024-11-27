@@ -20,7 +20,7 @@ npm run build
 ### 使用 TortoiseGit 进行本地修改的备份（Stash）
 
 
-> 中文叫: "收藏變更"
+> UI介面的中文名稱: "收藏變更"
 
 **选择 TortoiseGit > Stash Save：**
 
