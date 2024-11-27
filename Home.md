@@ -13,6 +13,9 @@ npm run build
 
 * 4 . 查看 git 提交紀錄
 
+## 查看分支樹
+
+TortoiseGit 中查看分支树和合并状况，你可以**使用 Log 和 Graph 功能。**
 
 
 ## 本地備分
