@@ -19,7 +19,8 @@ npm run build
 
 ### 使用 TortoiseGit 进行本地修改的备份（Stash）
 
-右键点击空白区域。
+
+> 中文叫: "收藏變更"
 
 **选择 TortoiseGit > Stash Save：**
 
