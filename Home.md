@@ -5,6 +5,10 @@
 
 * 2 . 把修改的檔案放進去資料夾，能 build
 
+```
+npm run build
+```
+
 * 3 . Coommit, and  Push
 
 * 4 . 查看 git 提交紀錄
