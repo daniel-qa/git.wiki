@@ -18,7 +18,7 @@ git checkout feature/my-feature
 
 ```
 git fetch origin     //從遠端倉庫拉取最新的數據到本地，而不會自動合併或改變你的工作分支
-git checkout develop
+git checkout develop  //換到 develop 分支
 git pull origin develop
 ```
 
