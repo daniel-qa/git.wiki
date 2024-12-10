@@ -1,6 +1,6 @@
 * [Git Merge 衝突](https://github.com/daniel-qa/git/wiki/Git-Merge-%E8%A1%9D%E7%AA%81)
 
-
+* [Git Merge 操作](https://github.com/daniel-qa/git/wiki/Git-Merge-%E6%93%8D%E4%BD%9C)
 
 
 ## Git 提交變更
