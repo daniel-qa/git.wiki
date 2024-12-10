@@ -17,7 +17,7 @@ git checkout feature/my-feature
 ### 2. 確保本地的 develop 分支是最新的
 
 ```
-git fetch origin
+git fetch origin     //從遠端倉庫拉取最新的數據到本地，而不會自動合併或改變你的工作分支
 git checkout develop
 git pull origin develop
 ```
