@@ -22,7 +22,7 @@ git checkout develop  //換到 develop 分支
 git pull origin develop
 ```
 
-git pull origin develop 是用來從遠端倉庫（origin）拉取 develop 分支的最新更新並合併到當前分支。
+**git pull origin develop 是用來從遠端倉庫（origin）拉取 develop 分支的最新更新並合併到當前分支。**
 
 * 這個命令會執行兩個操作：
 
