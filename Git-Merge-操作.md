@@ -22,6 +22,11 @@ git checkout develop  //換到 develop 分支
 git pull origin develop
 ```
 
+git pull origin develop 是用來從遠端倉庫（origin）拉取 develop 分支的最新更新並合併到當前分支。這個命令會執行兩個操作：
+
+拉取遠端更新（git fetch）：從遠端倉庫下載最新的數據，包括分支、提交和標籤等。
+合併遠端的更改（git merge）：將遠端 develop 分支的更新合併到當前分支。
+
 ### 3. 切換回開發分支
 
 ```
