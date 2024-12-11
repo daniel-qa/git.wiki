@@ -1,3 +1,6 @@
+
+* [先 Stash，再接取最新版本](https://github.com/daniel-qa/git/wiki/%E5%85%88-Stash%EF%BC%8C%E5%86%8D%E6%8E%A5%E5%8F%96%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC)
+
 * [Git Merge 衝突](https://github.com/daniel-qa/git/wiki/Git-Merge-%E8%A1%9D%E7%AA%81)
 
 * [Git Merge 操作](https://github.com/daniel-qa/git/wiki/Git-Merge-%E6%93%8D%E4%BD%9C)
