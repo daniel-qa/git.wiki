@@ -76,4 +76,10 @@ git pull origin TPE/Daniel
 ```
 git stash pop
 ```
-如果恢复时产生冲突，Git 会提示哪些文件有冲突，按照冲突解决的步骤处理即可。
+
+
+使用 git checkout 强制将所有冲突的文件恢复为 stash 中的版本：
+
+```
+git checkout --theirs .
+```
