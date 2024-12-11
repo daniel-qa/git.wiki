@@ -42,7 +42,7 @@ git checkout feature/my-feature
 ```
 git merge develop
 ```
-*放弃合并（如果需要）
+* 放弃合并（如果需要）
 
 如果在处理冲突时发现不需要合并，可以放弃合并操作：
 
