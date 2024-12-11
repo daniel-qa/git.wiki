@@ -26,3 +26,20 @@ git stash pop
 ```
 
 如果在恢复时发现冲突，Git 会提示你具体的冲突文件。手动解决冲突后继续提交即可。
+
+***
+
+## 把最新版本，併入你的開發分支
+
+### 1 .切換回開發分支
+
+```
+git checkout feature/my-feature
+```
+
+### 2 .合併 develop 分支到開發分支
+
+```
+git merge develop
+```
+
