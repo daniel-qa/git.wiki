@@ -7,6 +7,8 @@
 
 * [Visual Studio Git 管理](https://github.com/daniel-qa/git/wiki/Visual-Studio-Git-%E7%AE%A1%E7%90%86)
 
+* [比較分支差異](https://github.com/daniel-qa/git/wiki/%E6%AF%94%E8%BC%83%E5%88%86%E6%94%AF%E5%B7%AE%E7%95%B0)
+
 ## Git 提交變更
 
 * 1 . 用另一個資料夾，pull 最新的 code，並且能 build
