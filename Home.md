@@ -5,6 +5,7 @@
 
 * [Git Merge 衝突](https://github.com/daniel-qa/git/wiki/Git-Merge-%E8%A1%9D%E7%AA%81)
 
+* [Visual Studio Git 管理](https://github.com/daniel-qa/git/wiki/Visual-Studio-Git-%E7%AE%A1%E7%90%86)
 
 ## Git 提交變更
 
