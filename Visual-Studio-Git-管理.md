@@ -12,3 +12,11 @@
 
 
 4 . [比較分支](https://learn.microsoft.com/zh-tw/visualstudio/version-control/git-browse-repository?view=vs-2022#compare-branches)
+
+
+
+***
+
+## 簽出 (Checkout) 在版本控制系統中的意義
+
+簽出 在版本控制系統中，特別是 Git，是一個非常常見的操作。簡單來說，**簽出就是將遠端或本地的版本庫中的特定版本或分支的內容，複製到你的本地工作目錄中，以便你進行修改、查看或其他操作**。
