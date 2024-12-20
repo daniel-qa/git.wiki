@@ -1,5 +1,5 @@
 
-* [megre時，忽略衝突檔案，並保留目前分支中的程式碼](https://github.com/daniel-qa/git/wiki/megre%E6%99%82%EF%BC%8C%E5%BF%BD%E7%95%A5%E8%A1%9D%E7%AA%81%E6%AA%94%E6%A1%88%EF%BC%8C%E4%B8%A6%E4%BF%9D%E7%95%99%E7%9B%AE%E5%89%8D%E5%88%86%E6%94%AF%E4%B8%AD%E7%9A%84%E7%A8%8B%E5%BC%8F%E7%A2%BC(%E5%8D%B3%E9%96%8B%E7%99%BC%E4%B8%AD%E7%9A%84%E7%89%88%E6%9C%AC%EF%BC%89)
+* [megre時，忽略衝突檔案，並保留目前分支中的程式碼](https://github.com/daniel-qa/git/wiki/megre%E6%99%82%EF%BC%8C%E5%BF%BD%E7%95%A5%E8%A1%9D%E7%AA%81%E6%AA%94%E6%A1%88%EF%BC%8C%E4%B8%A6%E4%BF%9D%E7%95%99%E7%9B%AE%E5%89%8D%E5%88%86%E6%94%AF%E4%B8%AD%E7%9A%84%E7%A8%8B%E5%BC%8F%E7%A2%BC)
 
 * [强制推送](https://github.com/daniel-qa/git/wiki/%E5%BC%BA%E5%88%B6%E6%8E%A8%E9%80%81)
 
