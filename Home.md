@@ -1,5 +1,5 @@
 
-* [[Git 推送正規流程](https://github.com/daniel-qa/git/wiki/Git-%E6%8E%A8%E9%80%81%E6%AD%A3%E8%A6%8F%E6%B5%81%E7%A8%8B)](https://github.com/daniel-qa/git/wiki/Git-%E6%8E%A8%E9%80%81%E6%AD%A3%E8%A6%8F%E6%B5%81%E7%A8%8B)
+* [Git 推送正規流程](https://github.com/daniel-qa/git/wiki/Git-%E6%8E%A8%E9%80%81%E6%AD%A3%E8%A6%8F%E6%B5%81%E7%A8%8B)](https://github.com/daniel-qa/git/wiki/Git-%E6%8E%A8%E9%80%81%E6%AD%A3%E8%A6%8F%E6%B5%81%E7%A8%8B)
 
 ***
 
