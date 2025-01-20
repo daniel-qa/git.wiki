@@ -1,4 +1,8 @@
 
+* [](https://github.com/daniel-qa/git/wiki/Git-%E6%8E%A8%E9%80%81%E6%AD%A3%E8%A6%8F%E6%B5%81%E7%A8%8B)
+
+***
+
 * [手動 merge 遠端分支](https://github.com/daniel-qa/git/wiki/%E6%89%8B%E5%8B%95-merge-%E9%81%A0%E7%AB%AF%E5%88%86%E6%94%AF)
 
 * [手動解決衝突](https://github.com/daniel-qa/git/wiki/%E6%89%8B%E5%8B%95%E8%A7%A3%E6%B1%BA%E8%A1%9D%E7%AA%81)
