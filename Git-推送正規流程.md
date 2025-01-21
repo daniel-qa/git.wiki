@@ -13,3 +13,15 @@
 * 6 .切到 dep 分支，再把 test 分支 megre 進來
 
 * 7 .將 dep 分支，push 到 遠端分支
+
+***
+
+* 更新的連續操作順序
+
+pull => megre => commit, push
+
+切換分支後
+
+megre => commit, push
+
+
