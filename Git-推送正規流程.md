@@ -16,12 +16,16 @@
 
 ***
 
-* 更新的連續操作順序
+### 更新的連續操作順序
 
-pull => megre => commit, push
+* 本地先更新
 
-切換分支後
+  pull => megre => commit, push
 
-megre => commit, push
+* 切換分支後的更新
+
+  pull => megre => commit, push
+
+==> 其實都相同，標準化操作流程，可以節省決定時間
 
 
