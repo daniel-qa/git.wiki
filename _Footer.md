@@ -9,3 +9,5 @@
 * [Python Git 操作](https://github.com/daniel-qa/git/wiki/Python-Git-%E6%93%8D%E4%BD%9C)
 
 * [git diff 輸出格式](https://github.com/daniel-qa/git/wiki/git-diff-%E8%BC%B8%E5%87%BA%E6%A0%BC%E5%BC%8F)
+
+* [知識庫](https://github.com/daniel-qa/git/wiki/%E7%9F%A5%E8%AD%98%E5%BA%AB)
