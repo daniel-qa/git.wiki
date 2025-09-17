@@ -5,7 +5,7 @@
 可以使用強制推送，更新自己的本地開發的分支
 
 ```
-git push --force origin TPE/Daniel_Test
+git push --force origin TPE/Daniel
 ```
 
 
